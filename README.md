@@ -23,6 +23,8 @@ You choose which key sends each of F1-F12, so you can switch side panels without
 | Mac | Number row 1-9, 0 | - | = |
 | Windows | Numpad 1-9, 0 | Not set | Not set |
 
+<img src="docs/f-keys.png" alt="The default keys: the Mac number row from 1 to = sends F1 to F12, and the Windows numpad's 1 to 9 and 0 send F1 to F10" width="560">
+
 To change a key, open the "Mac F-keys" or "Windows F-keys" section in the plugin settings, click the F-key's box and press the key you want. Only plain keys are used, without Ctrl, Cmd, Alt or Shift.
 
 - A key bound to an F-key no longer does its normal job in the game while the remap is on, so avoid keys you need for something else.
